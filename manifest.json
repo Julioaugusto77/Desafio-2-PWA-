@@ -1,0 +1,19 @@
+{
+  "name": "FitSearch",
+  "short_name": "FitSearch",
+  "description": "Busque exercícios físicos por grupo muscular",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#00C853",
+  "lang": "pt-BR",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FitSearch — Busque exercícios físicos por grupo muscular e monte seu treino favorito." />
+  <meta name="theme-color" content="#00C853" />
+  <title>FitSearch</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <h1>💪 FitSearch</h1>
+      <p>Busque exercícios por grupo muscular</p>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <div class="busca-area">
+      <select id="grupo-muscular" aria-label="Selecione o grupo muscular">
+        <option value="">-- Escolha um grupo --</option>
+        <option value="chest">Peito</option>
+        <option value="back">Costas</option>
+        <option value="upper legs">Pernas</option>
+        <option value="upper arms">Braços</option>
+        <option value="waist">Abdômen / Core</option>
+        <option value="shoulders">Ombros</option>
+        <option value="lower legs">Panturrilha</option>
+        <option value="cardio">Cardio</option>
+      </select>
+      <button onclick="buscarExercicios()" aria-label="Buscar exercícios">Buscar</button>
+    </div>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <div id="favoritos-area" class="favoritos-area" style="display:none;">
+      <h2 class="section-title">⭐ Favoritos</h2>
+      <div id="lista-favoritos" class="cards"></div>
+    </div>
+
+    <div id="resultados-area">
+      <div id="lista-exercicios" class="cards"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
